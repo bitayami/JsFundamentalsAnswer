@@ -33,3 +33,37 @@ What goes into the three blank spaces? You can fill in the blanks with the name 
 
 Mr. Parkes did it in the dining room with the knife!
 */
+const suspect = "Mr. Parkes";
+let room = "";
+let weapon = "";
+let solved = false;
+
+if (suspect === "Mr. Parkes") {
+  room = "dining room";
+} else if (suspect === "Ms. Van Cleve") {
+  room = "gallery";
+} else if (suspect === "Mrs. Sparr") {
+  room = "billiards room";
+} else if (suspect === "Mr. Kalehoff") {
+  room = "ballroom";
+}
+
+if (room === "ballroom") {
+  weapon = "poison";
+} else if (room === "gallery") {
+  weapon = "trophy";
+} else if (room === "billiards room") {
+  weapon = "pool stick";
+} else if (room === "dining room") {
+  weapon = "knife";
+}
+
+if (room !== "") {
+  solved = true;
+}
+
+if (solved) {
+  console.log(
+    suspect + " did it in the " + room + " with the " + weapon + "!"
+  );
+}
