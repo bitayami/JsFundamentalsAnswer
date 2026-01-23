@@ -4,3 +4,10 @@ Call the emotions() function so that it prints the output you see below, but ins
 emotions("happy", laugh(2)); // you can use your laugh function from the previous quizzes
 Prints: "I am happy, haha!"
 */
+emotions("happy", function (num) {
+  var result = "";
+  for (var i = 0; i < num; i++) {
+    result += "ha";
+  }
+  return result + "!";
+});
